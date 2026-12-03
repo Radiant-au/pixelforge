@@ -1,0 +1,15 @@
+### Upload an image (replace ./test.jpg with your image path)
+POST http://localhost:3000/upload
+x-api-key: aksradiantisverycoolboy
+Content-Type: multipart/form-data; boundary=----FormBoundary
+
+------FormBoundary
+Content-Disposition: form-data; name="file"; filename="pf.jpeg"
+Content-Type: image/jpeg
+
+< /home/radiant/Pictures/pf.jpeg
+------FormBoundary--
+
+### Test invalid API key (should return 401)
+POST http://localhost:3000/upload
+x-api-key: wrong-key

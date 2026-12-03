@@ -1,0 +1,14 @@
+{
+  "name": "pixelforge",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@fastify/multipart": "^10.1.9",
+    "fastify": "^5.12.8",
+    "sharp": "^0.35.6",
+    "ssh2-sftp-client": "^13.0.1"
+  }
+}
